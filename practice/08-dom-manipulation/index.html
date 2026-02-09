@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--
+    ================================================
+    PRACTICE 8: DOM MANIPULATION
+    ================================================
+
+    Learn to interact with HTML elements using JavaScript!
+
+    Complete the TODOs in script.js to:
+    1. Select elements
+    2. Modify content
+    3. Change styles
+    4. Add/remove elements
+    5. Navigate the DOM tree
+    -->
+
+    <header>
+        <h1>DOM Manipulation Practice</h1>
+        <p>Open <code>script.js</code> and complete the exercises below.</p>
+    </header>
+
+    <main>
+        <!-- Exercise 1: Selecting Elements -->
+        <section class="exercise" id="exercise1">
+            <h2>Exercise 1: Select Elements</h2>
+            <p>Select the paragraph below and change its text.</p>
+            <p id="target-paragraph">I need to be changed!</p>
+            <button id="btn1">Run Exercise 1</button>
+        </section>
+
+        <!-- Exercise 2: Changing Styles -->
+        <section class="exercise" id="exercise2">
+            <h2>Exercise 2: Change Styles</h2>
+            <p>Change the style of the box below.</p>
+            <div id="style-box" class="box">Style Me!</div>
+            <button id="btn2">Run Exercise 2</button>
+        </section>
+
+        <!-- Exercise 3: Working with Classes -->
+        <section class="exercise" id="exercise3">
+            <h2>Exercise 3: Toggle Classes</h2>
+            <p>Add, remove, and toggle classes on the box.</p>
+            <div id="class-box" class="box">Toggle My Classes!</div>
+            <div class="button-group">
+                <button id="btn3-add">Add .active</button>
+                <button id="btn3-remove">Remove .active</button>
+                <button id="btn3-toggle">Toggle .active</button>
+            </div>
+        </section>
+
+        <!-- Exercise 4: Creating Elements -->
+        <section class="exercise" id="exercise4">
+            <h2>Exercise 4: Create Elements</h2>
+            <p>Create new elements and add them to the list.</p>
+            <ul id="dynamic-list">
+                <li>Item 1 (original)</li>
+                <li>Item 2 (original)</li>
+            </ul>
+            <input type="text" id="new-item-input" placeholder="Enter new item">
+            <button id="btn4">Add Item</button>
+        </section>
+
+        <!-- Exercise 5: Remove Elements -->
+        <section class="exercise" id="exercise5">
+            <h2>Exercise 5: Remove Elements</h2>
+            <p>Click on a card to remove it.</p>
+            <div id="card-container" class="card-container">
+                <div class="card">Card 1</div>
+                <div class="card">Card 2</div>
+                <div class="card">Card 3</div>
+                <div class="card">Card 4</div>
+            </div>
+        </section>
+
+        <!-- Exercise 6: Attributes -->
+        <section class="exercise" id="exercise6">
+            <h2>Exercise 6: Work with Attributes</h2>
+            <p>Modify attributes of the image and link.</p>
+            <img id="target-image" src="https://via.placeholder.com/150" alt="Placeholder">
+            <a id="target-link" href="#">Click Me</a>
+            <button id="btn6">Change Attributes</button>
+        </section>
+
+        <!-- Exercise 7: innerHTML vs textContent -->
+        <section class="exercise" id="exercise7">
+            <h2>Exercise 7: innerHTML vs textContent</h2>
+            <p>Understand the difference between innerHTML and textContent.</p>
+            <div id="content-box" class="box">Original Content</div>
+            <div class="button-group">
+                <button id="btn7-html">Use innerHTML</button>
+                <button id="btn7-text">Use textContent</button>
+            </div>
+        </section>
+
+        <!-- Exercise 8: DOM Navigation -->
+        <section class="exercise" id="exercise8">
+            <h2>Exercise 8: Navigate the DOM</h2>
+            <p>Use parent, child, and sibling properties.</p>
+            <div id="nav-container">
+                <div class="nav-item" id="item-a">A</div>
+                <div class="nav-item" id="item-b">B (Start Here)</div>
+                <div class="nav-item" id="item-c">C</div>
+            </div>
+            <p id="nav-output">Click buttons to see navigation results</p>
+            <div class="button-group">
+                <button id="btn8-parent">Get Parent</button>
+                <button id="btn8-prev">Previous Sibling</button>
+                <button id="btn8-next">Next Sibling</button>
+                <button id="btn8-children">Get All Children</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

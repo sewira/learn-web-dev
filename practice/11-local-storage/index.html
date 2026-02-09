@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalStorage Practice - Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--
+    ================================================
+    PRACTICE 11: LOCAL STORAGE
+    ================================================
+
+    Build a Todo App that saves to localStorage!
+
+    LocalStorage allows you to store data in the browser
+    that persists even after closing the browser.
+
+    Key methods:
+    - localStorage.setItem('key', 'value')
+    - localStorage.getItem('key')
+    - localStorage.removeItem('key')
+    - localStorage.clear()
+
+    IMPORTANT: localStorage only stores STRINGS!
+    Use JSON.stringify() to save objects/arrays
+    Use JSON.parse() to retrieve them
+    -->
+
+    <div class="container">
+        <header>
+            <h1>Todo App</h1>
+            <p>Your tasks are saved automatically!</p>
+        </header>
+
+        <!-- Add Todo Form -->
+        <form id="todo-form" class="todo-form">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" required>
+            <button type="submit">Add</button>
+        </form>
+
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Todo List -->
+        <ul id="todo-list" class="todo-list">
+            <!-- Todos will be rendered here -->
+        </ul>
+
+        <!-- Footer Stats -->
+        <div class="footer">
+            <span id="items-left">0 items left</span>
+            <button id="clear-completed" class="clear-btn">Clear Completed</button>
+        </div>
+
+        <!-- Storage Info -->
+        <div class="storage-info">
+            <h3>LocalStorage Data:</h3>
+            <pre id="storage-display"></pre>
+            <button id="clear-storage" class="danger-btn">Clear All Storage</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

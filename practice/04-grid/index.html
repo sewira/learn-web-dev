@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Practice - Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--
+    ================================================
+    PRACTICE 4: CSS GRID - PHOTO GALLERY
+    ================================================
+
+    TODO in style.css:
+
+    1. GALLERY CONTAINER (.gallery)
+       - Use display: grid
+       - Use repeat(auto-fit, minmax(250px, 1fr)) for responsive columns
+       - Add gap between items
+       - Add padding
+
+    2. GALLERY ITEMS (.gallery-item)
+       - Make some items span 2 columns or 2 rows
+       - Add border-radius
+       - Add overflow: hidden
+
+    3. GALLERY IMAGES
+       - Cover the entire container
+       - Add hover effect (scale)
+
+    4. OVERLAY (.overlay)
+       - Position absolute over the image
+       - Semi-transparent background
+       - Show on hover (opacity 0 -> 1)
+       - Center the text inside
+
+    BONUS:
+    - Make specific items larger using grid-column: span 2
+    - Add smooth transitions
+    -->
+
+    <h1 class="page-title">Photo Gallery</h1>
+
+    <div class="gallery">
+        <div class="gallery-item large">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600" alt="Nature landscape">
+            <div class="overlay">
+                <h3>Nature</h3>
+                <p>Beautiful landscapes</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400" alt="Mountains">
+            <div class="overlay">
+                <h3>Mountains</h3>
+                <p>Scenic views</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=400" alt="Waterfall">
+            <div class="overlay">
+                <h3>Waterfall</h3>
+                <p>Peaceful waters</p>
+            </div>
+        </div>
+
+        <div class="gallery-item tall">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Forest">
+            <div class="overlay">
+                <h3>Forest</h3>
+                <p>Into the woods</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=400" alt="Foggy hills">
+            <div class="overlay">
+                <h3>Hills</h3>
+                <p>Misty morning</p>
+            </div>
+        </div>
+
+        <div class="gallery-item large">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600" alt="Forest path">
+            <div class="overlay">
+                <h3>Path</h3>
+                <p>Journey ahead</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=400" alt="Sunlight through trees">
+            <div class="overlay">
+                <h3>Sunlight</h3>
+                <p>Golden rays</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=400" alt="Lake">
+            <div class="overlay">
+                <h3>Lake</h3>
+                <p>Still waters</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

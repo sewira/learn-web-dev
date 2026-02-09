@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopJS - Beginner E-Commerce Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--
+    ================================================
+    BEGINNER E-COMMERCE PROJECT: ShopJS
+    ================================================
+
+    This project combines everything you've learned:
+    - DOM Manipulation
+    - Event Handling
+    - Array Methods
+    - LocalStorage
+    - Responsive Design
+
+    FEATURES TO BUILD:
+    1. Display products from data
+    2. Add to cart functionality
+    3. Update cart quantities
+    4. Remove items from cart
+    5. Calculate totals
+    6. Save cart to localStorage
+    7. Search/filter products
+
+    Complete the TODO items in script.js!
+    -->
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <span class="logo-icon">🛒</span>
+                ShopJS
+            </a>
+
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search products...">
+                <button id="search-btn">🔍</button>
+            </div>
+
+            <button class="cart-btn" id="cart-btn">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="electronics">Electronics</button>
+                <button class="category-btn" data-category="clothing">Clothing</button>
+                <button class="category-btn" data-category="accessories">Accessories</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be rendered here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be rendered here -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="cart-tax">
+                <span>Tax (10%):</span>
+                <span id="cart-tax">$0.00</span>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">
+                Proceed to Checkout
+            </button>
+            <button class="clear-cart-btn" id="clear-cart-btn">
+                Clear Cart
+            </button>
+        </div>
+    </aside>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">
+        <span class="toast-message" id="toast-message"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

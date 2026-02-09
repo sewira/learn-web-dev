@@ -1,0 +1,314 @@
+/*
+================================================
+WEEK 1 CAPSTONE: SAASIFY LANDING PAGE
+================================================
+
+Style this complete landing page!
+Use everything you've learned:
+- CSS Selectors
+- Box Model
+- Flexbox & Grid
+- Responsive Design
+- Transitions & Transforms
+
+COLOR PALETTE (suggested):
+- Primary: #4f46e5 (indigo)
+- Primary Dark: #3730a3
+- Secondary: #10b981 (green)
+- Dark: #1e1b4b
+- Light: #f8fafc
+- Text: #334155
+- Text Light: #64748b
+
+TYPOGRAPHY (suggested):
+- Font: system-ui or Inter
+- Base: 16px
+- Line height: 1.6
+*/
+
+/* === YOUR CODE STARTS HERE === */
+
+/* Reset & Base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: #334155;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Buttons - TODO: Style these */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    text-align: center;
+}
+
+.btn-primary {
+    /* TODO */
+}
+
+.btn-secondary {
+    /* TODO */
+}
+
+.btn-outline {
+    /* TODO */
+}
+
+.btn-nav {
+    /* TODO */
+}
+
+.btn-cta {
+    /* TODO */
+}
+
+/* ================================
+   NAVBAR
+   ================================ */
+.navbar {
+    /* TODO: Sticky navbar with shadow */
+}
+
+.navbar-content {
+    /* TODO: Use flexbox - logo left, links right */
+}
+
+.logo {
+    /* TODO: Style logo */
+}
+
+.hamburger {
+    /* TODO: Style hamburger, hide on desktop */
+}
+
+.nav-links {
+    /* TODO: Hide on mobile, show on desktop */
+}
+
+/* ================================
+   HERO SECTION
+   ================================ */
+.hero {
+    /* TODO: Background, padding, text alignment */
+}
+
+.hero h1 {
+    /* TODO: Large heading */
+}
+
+.hero .highlight {
+    /* TODO: Highlighted text style */
+}
+
+.hero-subtitle {
+    /* TODO: Subtitle styling */
+}
+
+.hero-buttons {
+    /* TODO: Button layout */
+}
+
+.hero-stats {
+    /* TODO: Stats row with flexbox */
+}
+
+.stat {
+    /* TODO: Individual stat styling */
+}
+
+/* ================================
+   SECTION HEADER (reusable)
+   ================================ */
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-header h2 {
+    /* TODO */
+}
+
+.section-header p {
+    /* TODO */
+}
+
+/* ================================
+   FEATURES SECTION
+   ================================ */
+.features {
+    /* TODO: Section padding and background */
+}
+
+.features-grid {
+    /* TODO: CSS Grid - responsive columns */
+}
+
+.feature-card {
+    /* TODO: Card styling with hover effect */
+}
+
+.feature-icon {
+    /* TODO: Large icon */
+}
+
+/* ================================
+   PRICING SECTION
+   ================================ */
+.pricing {
+    /* TODO: Section styling */
+}
+
+.pricing-grid {
+    /* TODO: 3-column grid */
+}
+
+.pricing-card {
+    /* TODO: Card styling */
+}
+
+.pricing-card.popular {
+    /* TODO: Highlighted card */
+}
+
+.popular-badge {
+    /* TODO: Badge styling */
+}
+
+.price {
+    /* TODO: Price display */
+}
+
+.features-list {
+    /* TODO: List styling */
+}
+
+/* ================================
+   TESTIMONIALS SECTION
+   ================================ */
+.testimonials {
+    /* TODO: Section styling */
+}
+
+.testimonials-grid {
+    /* TODO: Grid layout */
+}
+
+.testimonial-card {
+    /* TODO: Card styling */
+}
+
+.testimonial-author {
+    /* TODO: Author layout with flexbox */
+}
+
+.author-avatar {
+    /* TODO: Circle avatar */
+}
+
+/* ================================
+   FAQ SECTION
+   ================================ */
+.faq {
+    /* TODO: Section styling */
+}
+
+.faq-list {
+    /* TODO: List layout */
+}
+
+.faq-item {
+    /* TODO: Accordion item styling */
+}
+
+.faq-item summary {
+    /* TODO: Summary/question styling */
+}
+
+.faq-item p {
+    /* TODO: Answer styling */
+}
+
+/* ================================
+   CTA SECTION
+   ================================ */
+.cta {
+    /* TODO: Eye-catching CTA section */
+}
+
+.cta-content {
+    /* TODO: Center content */
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+.footer {
+    /* TODO: Dark footer */
+}
+
+.footer-content {
+    /* TODO: Grid layout for columns */
+}
+
+.footer-section {
+    /* TODO: Individual column */
+}
+
+.footer-bottom {
+    /* TODO: Copyright bar */
+}
+
+/* ================================
+   RESPONSIVE STYLES
+   ================================ */
+
+/* Tablet (768px) */
+@media (min-width: 768px) {
+    /* TODO: Tablet adjustments */
+}
+
+/* Desktop (1024px) */
+@media (min-width: 1024px) {
+    /* TODO: Desktop adjustments */
+    /* - Show nav menu
+       - Larger fonts
+       - More columns in grids
+    */
+}

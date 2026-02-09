@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Practice - Navbar & Layout</title>
+    <link rel="stylesheet" href="solution.css">
+</head>
+
+<body>
+    <!--
+    ================================================
+    PRACTICE 3: FLEXBOX - NAVBAR & LAYOUT
+    ================================================
+
+    TODO in style.css:
+
+    PART 1: NAVBAR
+    - Logo on the left, nav links on the right
+    - Use justify-content: space-between
+    - Center items vertically with align-items
+    - Add gap between nav links
+
+    PART 2: HERO SECTION
+    - Center all content (horizontally AND vertically)
+    - Use flex-direction: column
+    - Min-height of 50vh
+
+    PART 3: FEATURES SECTION
+    - 3 cards in a row
+    - Equal width (flex: 1)
+    - Gap between cards
+    - Center the content inside each card
+
+    PART 4: FOOTER
+    - 3 columns with different content
+    - Space between columns
+    - On small screens, stack vertically
+    -->
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">MyBrand</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Welcome to MyBrand</h1>
+        <p>We build amazing web experiences</p>
+        <button class="cta-button">Get Started</button>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">&#128640;</div>
+            <h3>Fast</h3>
+            <p>Lightning fast performance for the best user experience.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">&#128274;</div>
+            <h3>Secure</h3>
+            <p>Top-notch security to keep your data safe and protected.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">&#128241;</div>
+            <h3>Responsive</h3>
+            <p>Works perfectly on all devices, from mobile to desktop.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Press</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Resources</h4>
+            <ul>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Documentation</a></li>
+                <li><a href="#">Help Center</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Contact</h4>
+            <ul>
+                <li>hello@mybrand.com</li>
+                <li>+1 234 567 890</li>
+                <li>Jakarta, Indonesia</li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>

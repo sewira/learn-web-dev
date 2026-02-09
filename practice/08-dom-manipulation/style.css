@@ -1,0 +1,200 @@
+/*
+================================================
+STYLES FOR DOM MANIPULATION PRACTICE
+================================================
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    background: #f0f4f8;
+    color: #334155;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 12px;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+header code {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.exercise {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.exercise h2 {
+    color: #667eea;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.exercise p {
+    margin-bottom: 1rem;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    margin: 0.25rem;
+}
+
+button:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+input[type="text"] {
+    padding: 0.5rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1rem;
+    margin-right: 0.5rem;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* Box styles */
+.box {
+    padding: 2rem;
+    background: #e2e8f0;
+    border-radius: 8px;
+    text-align: center;
+    margin: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.box.active {
+    background: #667eea;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* List styles */
+#dynamic-list {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+#dynamic-list li {
+    padding: 0.75rem 1rem;
+    background: #f8fafc;
+    margin-bottom: 0.5rem;
+    border-radius: 6px;
+    border-left: 4px solid #667eea;
+}
+
+#dynamic-list li.new-item {
+    border-left-color: #10b981;
+    background: #ecfdf5;
+}
+
+/* Card styles */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Image and link */
+#target-image {
+    display: block;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+#target-link {
+    display: inline-block;
+    color: #667eea;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Navigation items */
+#nav-container {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.nav-item {
+    flex: 1;
+    padding: 2rem;
+    background: #e2e8f0;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-item.highlight {
+    background: #667eea;
+    color: white;
+}
+
+#nav-output {
+    padding: 1rem;
+    background: #1e1b4b;
+    color: #a5b4fc;
+    border-radius: 6px;
+    font-family: monospace;
+}

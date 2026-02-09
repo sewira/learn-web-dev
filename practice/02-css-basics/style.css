@@ -1,0 +1,72 @@
+/*
+================================================
+PRACTICE 2: STYLE THE CARD COMPONENT
+================================================
+
+Write your CSS below to style the card!
+Look at the TODO list in index.html for guidance.
+*/
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* === YOUR CODE STARTS HERE === */
+
+/* 1. Body styles */
+body {
+    /* TODO: Add your styles */
+}
+
+/* 2. Card container */
+.card {
+    /* TODO: Add your styles */
+}
+
+/* 3. Card badge (NEW label) */
+.card-badge {
+    /* TODO: Position this in top-right corner */
+}
+
+/* 4. Card image */
+.card-image {
+    /* TODO: Add your styles */
+}
+
+/* 5. Card content area */
+.card-content {
+    /* TODO: Add your styles */
+}
+
+/* 6. Card title */
+.card-title {
+    /* TODO: Add your styles */
+}
+
+/* 7. Card description */
+.card-description {
+    /* TODO: Add your styles */
+}
+
+/* 8. Card price */
+.card-price {
+    /* TODO: Add your styles */
+}
+
+/* 9. Card button */
+.card-button {
+    /* TODO: Add your styles */
+}
+
+/* 10. Button hover state */
+.card-button:hover {
+    /* TODO: Add hover effect */
+}
+
+/* BONUS: Card hover effect */
+.card:hover {
+    /* TODO: Add lift effect */
+}

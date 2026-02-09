@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Basics Practice</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: #1a1a2e;
+            color: #eee;
+        }
+
+        h1 {
+            color: #00d9ff;
+        }
+
+        .exercise {
+            background: #16213e;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #00d9ff;
+        }
+
+        .exercise h3 {
+            color: #00d9ff;
+            margin-top: 0;
+        }
+
+        .output {
+            background: #0f0f23;
+            padding: 1rem;
+            border-radius: 4px;
+            font-family: monospace;
+            margin-top: 1rem;
+            min-height: 50px;
+        }
+
+        button {
+            background: #00d9ff;
+            color: #1a1a2e;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #00b8d9;
+        }
+
+        code {
+            background: #0f0f23;
+            padding: 2px 6px;
+            border-radius: 3px;
+            color: #ffd700;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>JavaScript Basics Practice</h1>
+    <p>Open <code>script.js</code> and complete the exercises. Check browser console (F12) for results.</p>
+
+    <div class="exercise">
+        <h3>Exercise 1: Variables & Data Types</h3>
+        <p>Create variables for a person's profile: name, age, isStudent, and hobbies (array).</p>
+        <button onclick="exercise1()">Run Exercise 1</button>
+        <div class="output" id="output1"></div>
+    </div>
+
+    <div class="exercise">
+        <h3>Exercise 2: Basic Operators</h3>
+        <p>Create a simple calculator that adds, subtracts, multiplies, and divides two numbers.</p>
+        <button onclick="exercise2()">Run Exercise 2</button>
+        <div class="output" id="output2"></div>
+    </div>
+
+    <div class="exercise">
+        <h3>Exercise 3: String Methods</h3>
+        <p>Practice string manipulation: uppercase, lowercase, split, includes, replace.</p>
+        <button onclick="exercise3()">Run Exercise 3</button>
+        <div class="output" id="output3"></div>
+    </div>
+
+    <div class="exercise">
+        <h3>Exercise 4: Conditional Statements</h3>
+        <p>Create a function that checks if a number is positive, negative, or zero.</p>
+        <button onclick="exercise4()">Run Exercise 4</button>
+        <div class="output" id="output4"></div>
+    </div>
+
+    <div class="exercise">
+        <h3>Exercise 5: Loops</h3>
+        <p>Use a loop to sum all numbers from 1 to 100.</p>
+        <button onclick="exercise5()">Run Exercise 5</button>
+        <div class="output" id="output5"></div>
+    </div>
+
+    <div class="exercise">
+        <h3>Exercise 6: Functions</h3>
+        <p>Create functions: regular, arrow, and one that returns another function.</p>
+        <button onclick="exercise6()">Run Exercise 6</button>
+        <div class="output" id="output6"></div>
+    </div>
+
+    <div class="exercise">
+        <h3>Exercise 7: FizzBuzz</h3>
+        <p>Classic challenge: Print 1-30. For multiples of 3 print "Fizz", multiples of 5 print "Buzz", both print "FizzBuzz".</p>
+        <button onclick="exercise7()">Run Exercise 7</button>
+        <div class="output" id="output7"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

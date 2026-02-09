@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods Practice</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e2e8f0;
+            padding: 2rem;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            color: #10b981;
+            margin-bottom: 0.5rem;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .exercise {
+            background: #1e293b;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #10b981;
+        }
+
+        .exercise h2 {
+            color: #10b981;
+            margin-bottom: 0.5rem;
+            font-size: 1.25rem;
+        }
+
+        .exercise p {
+            margin-bottom: 1rem;
+            color: #94a3b8;
+        }
+
+        .method-tag {
+            display: inline-block;
+            background: #10b981;
+            color: #1a1a2e;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-weight: bold;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        button {
+            background: #10b981;
+            color: #1a1a2e;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        button:hover {
+            background: #059669;
+        }
+
+        .output {
+            background: #0f172a;
+            padding: 1rem;
+            border-radius: 6px;
+            font-family: monospace;
+            margin-top: 1rem;
+            min-height: 60px;
+            white-space: pre-wrap;
+            word-break: break-all;
+        }
+
+        code {
+            background: #334155;
+            padding: 2px 6px;
+            border-radius: 3px;
+            color: #fbbf24;
+        }
+
+        .data-display {
+            background: #334155;
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!--
+    ================================================
+    PRACTICE 10: ARRAY METHODS
+    ================================================
+
+    Master the most important JavaScript array methods!
+    These are used constantly in real-world development.
+
+    Complete the exercises in script.js
+    -->
+
+    <header>
+        <h1>Array Methods Practice</h1>
+        <p>Master the essential array methods every developer needs</p>
+    </header>
+
+    <main>
+        <!-- Sample Data -->
+        <div class="exercise">
+            <h2>Sample Data</h2>
+            <p>We'll use this data throughout the exercises:</p>
+            <div class="data-display" id="sample-data">Loading...</div>
+        </div>
+
+        <!-- forEach -->
+        <div class="exercise">
+            <h2>Exercise 1: forEach</h2>
+            <span class="method-tag">forEach()</span>
+            <p>Loop through each item and log it. Does NOT return a new array.</p>
+            <button onclick="exercise1()">Run</button>
+            <div class="output" id="output1">Click Run to see output</div>
+        </div>
+
+        <!-- map -->
+        <div class="exercise">
+            <h2>Exercise 2: map</h2>
+            <span class="method-tag">map()</span>
+            <p>Transform each item. Returns a NEW array with transformed items.</p>
+            <p>Task: Create an array of product names only.</p>
+            <button onclick="exercise2()">Run</button>
+            <div class="output" id="output2">Click Run to see output</div>
+        </div>
+
+        <!-- filter -->
+        <div class="exercise">
+            <h2>Exercise 3: filter</h2>
+            <span class="method-tag">filter()</span>
+            <p>Keep only items that pass a test. Returns a NEW filtered array.</p>
+            <p>Task: Filter products that cost more than $50.</p>
+            <button onclick="exercise3()">Run</button>
+            <div class="output" id="output3">Click Run to see output</div>
+        </div>
+
+        <!-- find -->
+        <div class="exercise">
+            <h2>Exercise 4: find</h2>
+            <span class="method-tag">find()</span>
+            <p>Find the FIRST item that matches. Returns the item (not array).</p>
+            <p>Task: Find the product with id 3.</p>
+            <button onclick="exercise4()">Run</button>
+            <div class="output" id="output4">Click Run to see output</div>
+        </div>
+
+        <!-- findIndex -->
+        <div class="exercise">
+            <h2>Exercise 5: findIndex</h2>
+            <span class="method-tag">findIndex()</span>
+            <p>Find the INDEX of the first item that matches. Returns -1 if not found.</p>
+            <p>Task: Find the index of "Headphones" in the products array.</p>
+            <button onclick="exercise5()">Run</button>
+            <div class="output" id="output5">Click Run to see output</div>
+        </div>
+
+        <!-- some & every -->
+        <div class="exercise">
+            <h2>Exercise 6: some & every</h2>
+            <span class="method-tag">some()</span>
+            <span class="method-tag">every()</span>
+            <p><code>some()</code>: Returns true if ANY item passes the test.</p>
+            <p><code>every()</code>: Returns true if ALL items pass the test.</p>
+            <p>Task: Check if any product is out of stock. Check if all products are in stock.</p>
+            <button onclick="exercise6()">Run</button>
+            <div class="output" id="output6">Click Run to see output</div>
+        </div>
+
+        <!-- reduce -->
+        <div class="exercise">
+            <h2>Exercise 7: reduce</h2>
+            <span class="method-tag">reduce()</span>
+            <p>Reduce array to a single value (sum, average, object, etc.).</p>
+            <p>Task: Calculate the total value of all products (price × quantity).</p>
+            <button onclick="exercise7()">Run</button>
+            <div class="output" id="output7">Click Run to see output</div>
+        </div>
+
+        <!-- sort -->
+        <div class="exercise">
+            <h2>Exercise 8: sort</h2>
+            <span class="method-tag">sort()</span>
+            <p>Sort items in place. Be careful: mutates the original array!</p>
+            <p>Task: Sort products by price (low to high) and by name (A-Z).</p>
+            <button onclick="exercise8a()">Sort by Price</button>
+            <button onclick="exercise8b()">Sort by Name</button>
+            <div class="output" id="output8">Click a button to see output</div>
+        </div>
+
+        <!-- includes & indexOf -->
+        <div class="exercise">
+            <h2>Exercise 9: includes & indexOf</h2>
+            <span class="method-tag">includes()</span>
+            <span class="method-tag">indexOf()</span>
+            <p>Check if array contains a value and find its position.</p>
+            <p>Task: Check if certain categories exist in our category list.</p>
+            <button onclick="exercise9()">Run</button>
+            <div class="output" id="output9">Click Run to see output</div>
+        </div>
+
+        <!-- Chaining Methods -->
+        <div class="exercise">
+            <h2>Exercise 10: Method Chaining</h2>
+            <p>Combine multiple methods for powerful data transformations!</p>
+            <p>Task: Get names of in-stock products over $30, sorted A-Z.</p>
+            <button onclick="exercise10()">Run</button>
+            <div class="output" id="output10">Click Run to see output</div>
+        </div>
+
+        <!-- Bonus: Real-world scenario -->
+        <div class="exercise">
+            <h2>Bonus: Real-World Scenario</h2>
+            <p>Shopping cart calculation: Apply discount, calculate tax, get total.</p>
+            <button onclick="exerciseBonus()">Run</button>
+            <div class="output" id="outputBonus">Click Run to see output</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,127 @@
+/*
+================================================
+PRACTICE 4: CSS GRID - PHOTO GALLERY
+================================================
+
+Create a responsive photo gallery using CSS Grid!
+*/
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #1a1a2e;
+    color: white;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
+
+/* === YOUR CODE STARTS HERE === */
+
+/*
+1. GALLERY CONTAINER
+- display: grid
+- grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))
+- gap for spacing
+*/
+.gallery {
+    /* TODO: Add grid styles */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*
+2. GALLERY ITEM
+- position: relative (for overlay positioning)
+- border-radius
+- overflow: hidden
+- min-height (so empty items still show)
+*/
+.gallery-item {
+    /* TODO: Add styles */
+}
+
+/*
+3. MAKE SOME ITEMS LARGER
+- .large spans 2 columns
+- .tall spans 2 rows
+*/
+.gallery-item.large {
+    /* TODO: grid-column: span 2 */
+}
+
+.gallery-item.tall {
+    /* TODO: grid-row: span 2 */
+}
+
+/*
+4. GALLERY IMAGES
+- width & height 100%
+- object-fit: cover
+- transition for hover effect
+*/
+.gallery-item img {
+    /* TODO: Add styles */
+}
+
+/*
+5. HOVER EFFECT ON IMAGE
+- scale up slightly
+*/
+.gallery-item:hover img {
+    /* TODO: transform: scale(1.1) */
+}
+
+/*
+6. OVERLAY
+- position: absolute
+- cover entire parent (top, left, right, bottom: 0)
+- semi-transparent background
+- opacity: 0 by default
+- display: flex to center content
+- transition for smooth appear
+*/
+.overlay {
+    /* TODO: Add styles */
+}
+
+/*
+7. SHOW OVERLAY ON HOVER
+*/
+.gallery-item:hover .overlay {
+    /* TODO: opacity: 1 */
+}
+
+/*
+8. OVERLAY TEXT
+*/
+.overlay h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.overlay p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/*
+RESPONSIVE: On mobile, make all items single column
+*/
+@media (max-width: 600px) {
+    .gallery-item.large,
+    .gallery-item.tall {
+        /* TODO: Reset to single span */
+    }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Practice - Style a Card Component</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--
+    ================================================
+    PRACTICE 2: STYLE A CARD COMPONENT
+    ================================================
+
+    The HTML is already done. Your job is to style it in style.css!
+
+    TODO in style.css:
+
+    1. BODY STYLES
+       - Set background color to #f5f5f5
+       - Center the card on the page
+       - Use a nice font family
+
+    2. CARD CONTAINER (.card)
+       - White background
+       - Rounded corners (border-radius)
+       - Box shadow for depth
+       - Max width of 350px
+       - Overflow hidden (for the image)
+
+    3. CARD IMAGE (.card-image)
+       - Full width
+       - Fixed height (200px)
+       - Object-fit: cover
+
+    4. CARD CONTENT (.card-content)
+       - Add padding
+       - Style the heading, text, and price
+
+    5. CARD BUTTON (.card-button)
+       - Full width button
+       - Nice background color
+       - Hover effect (darker on hover)
+       - Transition for smooth hover
+
+    6. CARD BADGE (.card-badge)
+       - Position it in top-right corner of card
+       - Use absolute positioning
+       - Bright background color
+
+    BONUS:
+    - Add hover effect on the whole card (lift up with shadow)
+    - Add transition for smooth animations
+    -->
+
+    <div class="card">
+        <span class="card-badge">NEW</span>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Red Nike Shoe" class="card-image">
+        <div class="card-content">
+            <h2 class="card-title">Nike Air Max</h2>
+            <p class="card-description">Experience ultimate comfort with the new Nike Air Max. Perfect for running and everyday wear.</p>
+            <p class="card-price">$129.99</p>
+            <button class="card-button">Add to Cart</button>
+        </div>
+    </div>
+
+</body>
+</html>

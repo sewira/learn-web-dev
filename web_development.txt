@@ -1,0 +1,746 @@
+# **3-Week Intensive Web Development Curriculum**
+## Fast-Track Full-Stack Program
+
+You're right - let's focus on **what to learn** rather than day-by-day schedules. Here's the complete material organized by week with practice exercises.
+
+---
+
+# **WEEK 1: HTML, CSS & JavaScript Fundamentals**
+
+## **HTML - Core Concepts**
+
+### **Must Learn:**
+- Document structure (DOCTYPE, html, head, body)
+- Semantic elements (header, nav, main, section, article, aside, footer)
+- Text elements (h1-h6, p, span, div)
+- Links and navigation (a, href, target)
+- Images (img, src, alt)
+- Lists (ul, ol, li)
+- Tables (table, tr, td, th, thead, tbody)
+- Forms (form, input types, label, button, textarea, select)
+- Form attributes (name, id, placeholder, required, value)
+- Meta tags (viewport, charset, description)
+
+### **Practice Tasks:**
+1. Build a personal resume/CV page with all sections
+2. Create a recipe website with multiple pages
+3. Build a contact form with various input types
+4. Create a product listing page with tables and images
+
+---
+
+## **CSS - Core Concepts**
+
+### **Must Learn:**
+
+**Selectors & Basics:**
+- Element, class, ID selectors
+- Combining selectors (descendant, child, adjacent)
+- Pseudo-classes (:hover, :focus, :active, :nth-child)
+- Pseudo-elements (::before, ::after)
+
+**Box Model:**
+- Content, padding, border, margin
+- box-sizing: border-box
+- Width and height (%, px, vh, vw, rem, em)
+
+**Typography:**
+- font-family, font-size, font-weight, line-height
+- text-align, text-decoration, text-transform
+- Google Fonts integration
+
+**Colors & Backgrounds:**
+- Color formats (hex, rgb, rgba, hsl)
+- background-color, background-image
+- background-size, background-position
+- Gradients (linear-gradient, radial-gradient)
+
+**Flexbox:**
+- display: flex
+- flex-direction (row, column)
+- justify-content (flex-start, center, space-between, space-around)
+- align-items (flex-start, center, stretch)
+- flex-wrap
+- flex-grow, flex-shrink, flex-basis
+- gap
+
+**CSS Grid:**
+- display: grid
+- grid-template-columns, grid-template-rows
+- grid-gap / gap
+- grid-column, grid-row
+- fr unit, repeat(), minmax()
+- auto-fit, auto-fill
+
+**Responsive Design:**
+- Mobile-first approach
+- Media queries (@media)
+- Breakpoints (320px, 768px, 1024px, 1440px)
+- Responsive units (rem, em, %, vw, vh)
+- max-width, min-width for images
+
+**Positioning:**
+- position (static, relative, absolute, fixed, sticky)
+- top, right, bottom, left
+- z-index
+
+**Transitions & Basic Animations:**
+- transition property
+- transform (translate, scale, rotate)
+- Simple hover effects
+
+### **Practice Tasks:**
+1. **Navigation Bar:** Responsive navbar with logo and menu items (hamburger menu on mobile)
+2. **Card Layout:** Create a grid of product/service cards that's responsive (4 columns → 2 → 1)
+3. **Landing Page:** Hero section, features section with flexbox, testimonials grid, footer
+4. **Photo Gallery:** Masonry-style grid layout with hover effects
+5. **Clone a Website:** Pick a simple website (like a restaurant or portfolio) and recreate its layout
+
+---
+
+## **JavaScript - Core Concepts**
+
+### **Must Learn:**
+
+**Fundamentals:**
+- Variables (let, const, var - when to use each)
+- Data types (string, number, boolean, null, undefined, object, array)
+- Operators (arithmetic, comparison, logical, assignment)
+- Type conversion and coercion
+- Template literals (backticks)
+- Comments
+
+**Functions:**
+- Function declaration vs expression
+- Arrow functions
+- Parameters and arguments
+- Return values
+- Default parameters
+- Callback functions
+- Scope (global, function, block)
+
+**Control Flow:**
+- if/else statements
+- else if
+- Ternary operator (? :)
+- switch statements
+- Truthy and falsy values
+
+**Loops:**
+- for loop
+- while loop
+- do...while
+- break and continue
+- for...of loop
+
+**Arrays:**
+- Creating arrays
+- Accessing elements (index, bracket notation)
+- Array methods:
+  - push, pop, shift, unshift
+  - splice, slice
+  - indexOf, includes
+  - forEach, map, filter, reduce, find
+  - sort, reverse
+  - join, split
+- Array length
+- Spread operator (...)
+
+**Objects:**
+- Object literals
+- Properties and methods
+- Accessing properties (dot notation, bracket notation)
+- Adding/modifying/deleting properties
+- Object.keys(), Object.values(), Object.entries()
+- Destructuring
+- Shorthand property/method syntax
+- this keyword basics
+
+**ES6+ Features:**
+- Arrow functions
+- Destructuring (arrays and objects)
+- Spread operator
+- Rest parameters
+- Template literals
+- Default parameters
+- let and const
+
+**DOM Manipulation:**
+- Selecting elements:
+  - getElementById
+  - querySelector, querySelectorAll
+  - getElementsByClassName, getElementsByTagName
+- Changing content:
+  - textContent, innerHTML
+  - value (for inputs)
+- Changing styles:
+  - style property
+  - classList (add, remove, toggle, contains)
+- Attributes:
+  - setAttribute, getAttribute, removeAttribute
+  - dataset
+- Creating/removing elements:
+  - createElement
+  - appendChild, append
+  - removeChild, remove
+
+**Events:**
+- addEventListener
+- Common events (click, submit, input, change, keydown, mouseover)
+- Event object (e.target, e.preventDefault())
+- Event bubbling basics
+- Form submission handling
+
+**Storage:**
+- localStorage (setItem, getItem, removeItem, clear)
+- JSON.stringify, JSON.parse
+- Persisting data across page refreshes
+
+**Async JavaScript (Introduction):**
+- setTimeout, setInterval
+- Fetch API basics
+- Promises (then, catch)
+- async/await syntax
+- Handling API responses
+- Error handling (try/catch)
+
+### **Practice Tasks:**
+
+**Beginner Projects:**
+1. **Calculator:** Basic arithmetic operations with buttons
+2. **To-Do List:** Add, delete, mark complete, persist with localStorage
+3. **Color Flipper:** Random background color generator
+4. **Counter:** Increment, decrement, reset with color changes
+5. **Modal/Popup:** Open and close modal windows
+
+**Intermediate Projects:**
+6. **Form Validator:** Real-time validation for email, password, etc.
+7. **Quiz App:** Multiple choice questions, score tracking, timer
+8. **Expense Tracker:** Add income/expenses, calculate balance, filter by category
+9. **Notes App:** Create, edit, delete notes with localStorage
+10. **Grocery List:** Add items, mark as purchased, clear list
+
+**API Integration:**
+11. **Weather App:** Fetch weather data from API (OpenWeatherMap)
+12. **Random User Generator:** Display random user profiles
+13. **Movie Search:** Search movies using OMDB API
+14. **Joke Generator:** Fetch and display random jokes
+15. **GitHub Profile Finder:** Search GitHub users and display repos
+
+---
+
+## **Week 1 Capstone Project**
+
+### **Build a Complete Landing Page with Interactivity**
+
+**Requirements:**
+- Responsive multi-section landing page (Hero, Features, Pricing, FAQ, Contact)
+- Sticky navigation with smooth scrolling
+- Interactive FAQ accordion
+- Form validation for contact form
+- Modal for pricing details
+- Theme switcher (light/dark mode with localStorage)
+- Animated scroll effects
+- Mobile hamburger menu
+- All data should be manageable through JavaScript (easy to update)
+
+**Technical Stack:**
+- Semantic HTML5
+- CSS Grid and Flexbox
+- Vanilla JavaScript (no frameworks)
+- localStorage for theme preference
+- Responsive design (mobile-first)
+
+---
+
+# **WEEK 2: React Frontend Framework**
+
+## **React Fundamentals - Core Concepts**
+
+### **Must Learn:**
+
+**Setup & Basics:**
+- Why React? (component-based, virtual DOM, ecosystem)
+- Create React App vs Vite (use Vite - faster)
+- Project structure
+- JSX syntax and rules
+- Components (functional components)
+- Importing/exporting components
+- Fragment (<> </>)
+
+**Props:**
+- Passing props
+- Props destructuring
+- children prop
+- Default props
+- PropTypes (optional but good practice)
+
+**State:**
+- useState hook
+- Updating state
+- State vs props
+- Multiple state variables
+- State with objects and arrays
+- Immutability in React
+
+**Events:**
+- Event handling in React
+- Synthetic events
+- Passing arguments to event handlers
+- Event object
+
+**Conditional Rendering:**
+- if/else
+- Ternary operators
+- && operator
+- Multiple conditionals
+
+**Lists & Keys:**
+- map() to render lists
+- Unique keys (why they matter)
+- Filtering lists
+- Sorting lists
+
+**Forms:**
+- Controlled components
+- Handling inputs (text, checkbox, radio, select)
+- Form submission
+- Multiple inputs
+- Form validation
+
+**useEffect Hook:**
+- When to use useEffect
+- Dependency array
+- Cleanup functions
+- Multiple useEffect hooks
+- Fetching data with useEffect
+
+**Component Lifecycle:**
+- Mounting, updating, unmounting
+- Understanding useEffect in lifecycle context
+
+**Styling in React:**
+- CSS modules
+- Inline styles
+- className vs class
+- CSS-in-JS basics (styled-components - optional)
+- Tailwind CSS with React (optional)
+
+**React Patterns:**
+- Lifting state up
+- Composition vs inheritance
+- Container/Presentational components
+- Custom hooks (basics)
+
+**React Router:**
+- BrowserRouter, Routes, Route
+- Link and NavLink
+- URL parameters (useParams)
+- Programmatic navigation (useNavigate)
+- 404 pages
+- Nested routes
+
+**Context API:**
+- Creating context
+- Provider and Consumer
+- useContext hook
+- When to use Context vs props
+- Global state management basics
+
+**API Integration:**
+- Fetching data in React
+- Loading states
+- Error handling
+- Async operations with useEffect
+- Environment variables (.env)
+
+**Performance Basics:**
+- React.memo (basic understanding)
+- Avoiding unnecessary re-renders
+- Key prop importance
+
+### **Practice Tasks:**
+
+**Small Components:**
+1. **Reusable Button Component:** Different variants (primary, secondary, danger)
+2. **Card Component:** Reusable card with props for image, title, description
+3. **Avatar Component:** Display user image with fallback
+4. **Badge Component:** Status badges (new, sale, out of stock)
+5. **Alert Component:** Success, error, warning, info alerts
+
+**State Management:**
+6. **Counter with Multiple Buttons:** Increment by 1, 5, 10; Decrement; Reset
+7. **Toggle Component:** Show/hide content
+8. **Tabs Component:** Switch between different content panels
+9. **Accordion:** Expand/collapse sections
+10. **Star Rating:** Interactive 5-star rating system
+
+**Forms:**
+11. **Login Form:** Email and password with validation
+12. **Registration Form:** Multiple fields with real-time validation
+13. **Multi-Step Form:** Wizard-style form with progress indicator
+14. **Survey Form:** Various input types with conditional questions
+15. **Search Filter:** Filter items based on search input
+
+**Lists & Data Display:**
+16. **Todo List (React version):** Add, delete, toggle, filter todos
+17. **Shopping Cart:** Add items, update quantities, calculate total
+18. **User Table:** Display user data with sorting and filtering
+19. **Pagination Component:** Navigate through pages of data
+20. **Infinite Scroll List:** Load more items as user scrolls
+
+**API Projects:**
+21. **Weather Dashboard:** Current weather + 5-day forecast
+22. **Recipe Finder:** Search recipes with filters
+23. **Movie Database:** Browse, search, view details (TMDB API)
+24. **News Reader:** Fetch and display news articles by category
+25. **Cryptocurrency Tracker:** Live prices with charts
+
+**Routing Projects:**
+26. **Multi-Page Portfolio:** Home, About, Projects, Contact pages
+27. **Blog Platform:** List view, detail view, categories
+28. **E-commerce Product Pages:** Products list, product detail, cart
+29. **Dashboard App:** Multiple views with sidebar navigation
+
+---
+
+## **Week 2 Capstone Project**
+
+### **Build a Full-Featured React Application**
+
+**Choose ONE:**
+
+### **Option 1: Task Management App (Like Trello/Todoist)**
+- Multiple task lists/boards
+- Drag and drop tasks (use react-beautiful-dnd or simple version)
+- Add, edit, delete tasks
+- Task details (title, description, due date, priority)
+- Filter and sort tasks
+- Search functionality
+- Dark/light mode toggle
+- Local storage persistence
+- Responsive design
+
+### **Option 2: E-commerce Product Catalog**
+- Product listing with categories
+- Product detail pages
+- Shopping cart functionality
+- Add/remove/update quantities
+- Price calculations
+- Search and filter products
+- Sort by price/name/rating
+- Wishlist feature
+- Checkout form (no real payment)
+- Use fake API (fakestoreapi.com)
+- Responsive design
+
+### **Option 3: Social Media Dashboard**
+- User authentication (fake/mock)
+- Create posts with images
+- Like and comment on posts
+- User profiles
+- Follow/unfollow users
+- Feed with posts from followed users
+- Notifications panel
+- Search users
+- Use JSONPlaceholder API or create mock data
+- Responsive design
+
+**Technical Requirements for All Options:**
+- React Router (multiple pages)
+- Context API for global state
+- Custom hooks (at least 2)
+- useEffect for data fetching/side effects
+- Form validation
+- Error handling and loading states
+- Responsive design (mobile, tablet, desktop)
+- Clean component structure
+- PropTypes or TypeScript (bonus)
+- Deployed online (Vercel/Netlify)
+
+---
+
+# **WEEK 3: Backend Development with Node.js**
+
+## **Backend Fundamentals - Core Concepts**
+
+### **Must Learn:**
+
+**Node.js Basics:**
+- What is Node.js? (JavaScript runtime)
+- Node vs Browser JavaScript
+- Installing Node.js and npm
+- package.json and dependencies
+- Node modules system (require, module.exports)
+- ES Modules (import/export)
+- Running JavaScript files with node
+- npm scripts
+
+**Core Node Modules:**
+- fs (file system) - reading/writing files
+- path - working with file paths
+- http - creating basic server (before Express)
+- Understanding async file operations
+
+**Express.js Framework:**
+- What is Express?
+- Setting up Express app
+- Basic routing (GET, POST, PUT, DELETE)
+- Route parameters (:id)
+- Query parameters (?name=value)
+- Request and response objects
+- Sending responses (json, send, status)
+- Middleware concept
+- express.json() middleware
+- express.static() for serving files
+- CORS (cross-origin resource sharing)
+- Environment variables (.env, dotenv)
+
+**REST API Concepts:**
+- What is REST?
+- HTTP methods and their purposes
+- Status codes (200, 201, 400, 404, 500)
+- API endpoints structure
+- Request/response cycle
+- CRUD operations (Create, Read, Update, Delete)
+- API testing with Postman or Thunder Client
+
+**MongoDB & Mongoose:**
+- NoSQL vs SQL databases
+- MongoDB Atlas (cloud database)
+- Connecting to MongoDB
+- Mongoose ODM (Object Data Modeling)
+- Schemas and Models
+- Data types and validation
+- CRUD operations with Mongoose:
+  - Create: .save(), .create()
+  - Read: .find(), .findById(), .findOne()
+  - Update: .findByIdAndUpdate(), .updateOne()
+  - Delete: .findByIdAndDelete(), .deleteOne()
+- Query filtering and sorting
+- Populate (relationships between collections)
+
+**Authentication Basics:**
+- Password hashing (bcrypt)
+- JSON Web Tokens (JWT)
+- Login/register endpoints
+- Protecting routes (middleware)
+- Storing tokens (cookies vs localStorage)
+- User sessions basics
+
+**Error Handling:**
+- try/catch blocks
+- Express error handling middleware
+- Custom error classes
+- Validation errors
+- Async error handling
+
+**File Uploads:**
+- Multer middleware
+- Handling image/file uploads
+- Storing files locally or cloud (Cloudinary basics)
+
+**API Security Basics:**
+- Input validation and sanitization
+- Rate limiting
+- Helmet.js for security headers
+- Environment variables for secrets
+- HTTPS basics
+
+### **Practice Tasks:**
+
+**Basic Server:**
+1. **Hello World Server:** Basic Express server with routes
+2. **Static File Server:** Serve HTML/CSS/JS files
+3. **Simple API:** Return JSON data (hardcoded array)
+4. **Calculator API:** Endpoints for arithmetic operations
+5. **Time API:** Return current time in different formats
+
+**File System:**
+6. **File Logger:** Write logs to a text file
+7. **JSON Storage:** Read/write JSON files as a database
+8. **File Upload:** Upload and store files locally
+9. **Image Gallery API:** Serve images from a folder
+
+**MongoDB Projects:**
+10. **User CRUD API:** Create, read, update, delete users
+11. **Blog Posts API:** Full CRUD for blog articles
+12. **Product Inventory API:** Manage products with categories
+13. **Task API:** Todo items with completion status
+14. **Notes API:** Personal notes with timestamps
+
+**Authentication:**
+15. **User Registration:** Sign up with password hashing
+16. **User Login:** Login with JWT token
+17. **Protected Routes:** Middleware to verify tokens
+18. **User Profile:** Get/update authenticated user info
+
+**Full APIs:**
+19. **Recipe API:** CRUD operations with ingredients and instructions
+20. **Movie Review API:** Movies, reviews, ratings
+21. **Contact Book API:** Store contact information
+22. **Expense Tracker API:** Track income/expenses with categories
+23. **Quiz API:** Questions, answers, score tracking
+
+---
+
+## **Week 3 Capstone Project**
+
+### **Build a Full-Stack MERN Application**
+
+**Connect your Week 2 React app to a real backend!**
+
+**Choose ONE:**
+
+### **Option 1: Full-Stack Task Manager**
+**Frontend (React):**
+- User registration and login
+- Dashboard with user's tasks
+- Create, edit, delete tasks
+- Mark tasks as complete
+- Filter by status, priority, category
+- Search tasks
+- Dark/light mode
+
+**Backend (Node/Express/MongoDB):**
+- User authentication (JWT)
+- Protected task routes
+- Task CRUD endpoints
+- User-specific data (tasks belong to users)
+- Data validation
+- Error handling
+
+**Database Schema:**
+- Users: email, password (hashed), name, createdAt
+- Tasks: title, description, status, priority, category, dueDate, userId, createdAt
+
+### **Option 2: Full-Stack Blog Platform**
+**Frontend (React):**
+- Home page with all posts
+- Single post view with comments
+- User registration/login
+- Create/edit/delete own posts
+- Add comments to posts
+- Filter posts by category
+- User profile page
+
+**Backend (Node/Express/MongoDB):**
+- User authentication
+- Post CRUD operations
+- Comment system
+- User can only edit/delete own posts
+- Post categories
+- Populate author info in posts
+
+**Database Schema:**
+- Users: username, email, password, bio, avatar
+- Posts: title, content, author (ref to User), category, createdAt
+- Comments: text, author (ref to User), post (ref to Post), createdAt
+
+### **Option 3: Full-Stack E-commerce API**
+**Frontend (React):**
+- Product catalog with filtering
+- Product detail pages
+- Shopping cart
+- User authentication
+- Order history
+- Admin panel (add/edit products - bonus)
+
+**Backend (Node/Express/MongoDB):**
+- Product CRUD (admin only)
+- User authentication
+- Cart management
+- Order processing
+- Product categories and search
+- Image uploads for products
+
+**Database Schema:**
+- Users: email, password, name, isAdmin, cart, orders
+- Products: name, description, price, image, category, stock, rating
+- Orders: user (ref), items, totalPrice, status, createdAt
+
+---
+
+## **Final Project Requirements:**
+
+**Technical Stack:**
+- Frontend: React with Router and Context/State management
+- Backend: Node.js + Express
+- Database: MongoDB with Mongoose
+- Authentication: JWT
+- Deployment: Frontend (Vercel/Netlify) + Backend (Render/Railway)
+
+**Must Have:**
+- User authentication (register, login, logout)
+- Protected routes (both frontend and backend)
+- Full CRUD operations
+- Input validation (both sides)
+- Error handling
+- Loading states
+- Responsive design
+- Environment variables
+- Git version control
+- README with setup instructions
+
+**Bonus Features:**
+- Password reset functionality
+- Email verification (using nodemailer)
+- File/image uploads
+- Pagination
+- Search functionality
+- Real-time updates (Socket.io - advanced)
+- Admin dashboard
+- Rate limiting
+- Testing (Jest/Supertest basics)
+
+---
+
+## **Learning Resources**
+
+### **HTML/CSS:**
+- MDN Web Docs
+- CSS-Tricks
+- Flexbox Froggy, Grid Garden (games)
+- Kevin Powell (YouTube)
+
+### **JavaScript:**
+- JavaScript.info
+- Eloquent JavaScript (free book)
+- FreeCodeCamp
+- Wes Bos courses (some free)
+
+### **React:**
+- Official React Docs (react.dev)
+- React Router Docs
+- Scrimba React Course
+- Net Ninja React Tutorial (YouTube)
+
+### **Node.js/Backend:**
+- Node.js Official Docs
+- Express.js Docs
+- MongoDB University (free courses)
+- Mongoose Docs
+- Traversy Media (YouTube)
+- The Net Ninja Node.js Course
+
+### **Tools:**
+- VS Code
+- Postman/Thunder Client (API testing)
+- MongoDB Compass (database GUI)
+- Git/GitHub
+- Chrome DevTools
+
+---
+
+## **Success Tips:**
+
+1. **Code every concept immediately** - don't just read/watch
+2. **Build projects, not tutorials** - apply what you learn
+3. **Debug your own code** - read error messages carefully
+4. **Use documentation** - get comfortable reading official docs
+5. **Google effectively** - learn to search for solutions
+6. **Join communities** - Discord, Reddit r/webdev, Stack Overflow
+7. **Git commit frequently** - track your progress
+8. **Deploy your projects** - put them online to show others
+
+**This is an intense pace. Be ready to commit 4-6 hours daily. Good luck! 🚀**

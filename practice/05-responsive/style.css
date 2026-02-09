@@ -1,0 +1,234 @@
+/*
+================================================
+PRACTICE 5: RESPONSIVE DESIGN - MOBILE FIRST
+================================================
+
+Start with MOBILE styles, then add media queries for larger screens!
+*/
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ================================
+   BASE STYLES (Mobile First)
+   These apply to ALL screen sizes
+   ================================ */
+
+/* NAVBAR - Mobile */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4f46e5;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    /* TODO: Show on mobile, hide on desktop */
+}
+
+.nav-menu {
+    /* TODO: Hide on mobile by default */
+    /* On mobile, this would be toggled with JavaScript */
+    /* For this exercise, just hide it */
+}
+
+.nav-menu a:hover {
+    color: #4f46e5;
+}
+
+/* HERO - Mobile */
+.hero {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    /* TODO: Increase padding on larger screens */
+}
+
+.hero h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    /* TODO: Increase size on larger screens */
+}
+
+.hero p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* TODO: Make row on larger screens */
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-primary {
+    background: white;
+    color: #4f46e5;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* SERVICES SECTION - Mobile */
+.services {
+    padding: 3rem 1rem;
+    /* TODO: Increase padding on larger screens */
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    /* TODO: Increase size on desktop */
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* TODO:
+       - 2 columns on tablet (768px)
+       - 4 columns on desktop (1024px)
+    */
+}
+
+.card {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* FOOTER - Mobile */
+.footer {
+    background: #1a1a2e;
+    color: white;
+    padding: 3rem 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    /* TODO:
+       - 2 columns on tablet
+       - 4 columns on desktop
+    */
+}
+
+.footer-section h4 {
+    margin-bottom: 1rem;
+    color: #4f46e5;
+}
+
+.footer-section li {
+    margin-bottom: 0.5rem;
+    color: #aaa;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+/* ================================
+   TABLET STYLES (768px and up)
+   ================================ */
+@media (min-width: 768px) {
+    /* TODO: Add tablet styles */
+
+    /* Navbar */
+
+    /* Hero */
+
+    /* Cards - 2 columns */
+
+    /* Footer - 2 columns */
+}
+
+/* ================================
+   DESKTOP STYLES (1024px and up)
+   ================================ */
+@media (min-width: 1024px) {
+    /* TODO: Add desktop styles */
+
+    /* Navbar - show menu, hide hamburger */
+
+    /* Hero - larger fonts and padding */
+
+    /* Cards - 4 columns */
+
+    /* Footer - 4 columns */
+}

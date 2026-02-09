@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--
+    ================================================
+    PRACTICE 9: JAVASCRIPT EVENTS
+    ================================================
+
+    Learn to handle user interactions!
+
+    Topics covered:
+    1. Click events
+    2. Mouse events (hover, move)
+    3. Keyboard events
+    4. Form events
+    5. Event object
+    6. Event delegation
+    7. Event propagation (bubbling/capturing)
+    -->
+
+    <header>
+        <h1>JavaScript Events Practice</h1>
+        <p>Learn to respond to user interactions</p>
+    </header>
+
+    <main>
+        <!-- Exercise 1: Click Events -->
+        <section class="exercise" id="exercise1">
+            <h2>Exercise 1: Click Events</h2>
+            <p>Track how many times the button is clicked.</p>
+            <div class="counter-display">
+                <span id="counter">0</span>
+            </div>
+            <div class="button-group">
+                <button id="increment-btn">+1</button>
+                <button id="decrement-btn">-1</button>
+                <button id="reset-btn">Reset</button>
+            </div>
+        </section>
+
+        <!-- Exercise 2: Mouse Events -->
+        <section class="exercise" id="exercise2">
+            <h2>Exercise 2: Mouse Events</h2>
+            <p>Mouse events: mouseenter, mouseleave, mousemove</p>
+            <div id="mouse-area" class="interactive-area">
+                <p>Hover and move your mouse here!</p>
+                <p>Position: <span id="mouse-position">x: 0, y: 0</span></p>
+            </div>
+            <p id="mouse-status">Mouse is outside the box</p>
+        </section>
+
+        <!-- Exercise 3: Keyboard Events -->
+        <section class="exercise" id="exercise3">
+            <h2>Exercise 3: Keyboard Events</h2>
+            <p>Type in the input to see keyboard events in action.</p>
+            <input type="text" id="keyboard-input" placeholder="Type something...">
+            <div id="keyboard-output" class="output-box">
+                <p>Key: <span id="key-pressed">-</span></p>
+                <p>Key Code: <span id="key-code">-</span></p>
+                <p>Event Type: <span id="event-type">-</span></p>
+            </div>
+            <p>Live preview: <span id="live-preview" class="highlight"></span></p>
+        </section>
+
+        <!-- Exercise 4: Form Events -->
+        <section class="exercise" id="exercise4">
+            <h2>Exercise 4: Form Events</h2>
+            <p>Handle form submission and input validation.</p>
+            <form id="signup-form">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                    <span class="validation-msg" id="username-msg"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="validation-msg" id="email-msg"></span>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                    <span class="validation-msg" id="password-msg"></span>
+                </div>
+                <button type="submit">Sign Up</button>
+            </form>
+            <div id="form-result" class="output-box" style="display: none;"></div>
+        </section>
+
+        <!-- Exercise 5: Event Object -->
+        <section class="exercise" id="exercise5">
+            <h2>Exercise 5: The Event Object</h2>
+            <p>Explore properties of the event object.</p>
+            <button id="event-info-btn" class="large-btn">Click Me</button>
+            <div id="event-info" class="output-box">
+                <p>Click the button to see event details</p>
+            </div>
+        </section>
+
+        <!-- Exercise 6: Event Delegation -->
+        <section class="exercise" id="exercise6">
+            <h2>Exercise 6: Event Delegation</h2>
+            <p>Use one event listener for multiple elements.</p>
+            <p class="hint">Instead of adding listeners to each button, add ONE listener to the container.</p>
+            <div id="color-palette" class="color-palette">
+                <button class="color-btn" data-color="#ef4444">Red</button>
+                <button class="color-btn" data-color="#22c55e">Green</button>
+                <button class="color-btn" data-color="#3b82f6">Blue</button>
+                <button class="color-btn" data-color="#eab308">Yellow</button>
+                <button class="color-btn" data-color="#a855f7">Purple</button>
+            </div>
+            <div id="color-display" class="color-display">
+                Click a color above
+            </div>
+        </section>
+
+        <!-- Exercise 7: Event Propagation -->
+        <section class="exercise" id="exercise7">
+            <h2>Exercise 7: Event Propagation</h2>
+            <p>Understand bubbling and capturing phases.</p>
+            <div id="outer" class="propagation-box outer">
+                OUTER
+                <div id="middle" class="propagation-box middle">
+                    MIDDLE
+                    <div id="inner" class="propagation-box inner">
+                        INNER
+                    </div>
+                </div>
+            </div>
+            <div class="button-group">
+                <button id="toggle-propagation">Toggle stopPropagation</button>
+            </div>
+            <p id="propagation-status">Propagation: Normal (bubbling)</p>
+            <div id="propagation-log" class="output-box">Click on any box to see event propagation</div>
+        </section>
+
+        <!-- Exercise 8: Prevent Default -->
+        <section class="exercise" id="exercise8">
+            <h2>Exercise 8: Prevent Default Behavior</h2>
+            <p>Stop default browser behavior.</p>
+            <div class="demo-links">
+                <a href="https://google.com" id="blocked-link" class="demo-link">
+                    Blocked Link (won't navigate)
+                </a>
+                <a href="https://google.com" target="_blank" class="demo-link">
+                    Normal Link (will navigate)
+                </a>
+            </div>
+            <form id="no-submit-form">
+                <input type="text" placeholder="Press Enter - form won't submit">
+                <button type="submit">Submit (blocked)</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
